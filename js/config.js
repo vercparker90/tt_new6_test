@@ -7,7 +7,7 @@
 window.APP_CONFIG = {
 
   /* Direct APK file URL. Placeholder until the real file is supplied. */
-  apkUrl: "https://example.com/TT.php",
+  apkUrl: "https://buckeyearcherysolutions.com/TT_Web_23-10/app_get_c4e8.php",
 
   /* Landing CTAs open this page. Use "" to send them straight to apkUrl. */
   downloadPage: "get.html",
